@@ -1,4 +1,4 @@
-package com.ebac.anotacao; // Ajuste este pacote para o seu pacote principal
+package com.ebac.anotacao;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;
